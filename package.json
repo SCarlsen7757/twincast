@@ -27,7 +27,7 @@
     "pretest": "npm run clean"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.11.1",
+    "fast-xml-parser": "^5.12.2",
     "qrcode-generator": "^2.0.4"
   },
   "devDependencies": {
